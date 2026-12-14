@@ -783,6 +783,17 @@ section{padding:72px 0}
 .saude-limits svg{color:#ffcf3f;flex:none;margin-top:2px}
 .saude-limits p{color:#c9c4f2}
 .saude-limits strong{color:#fff}
+.saude-aviso{display:flex;gap:16px;align-items:flex-start;background:#fff3cf;color:#141036;border:2px solid #d99a00;
+  border-radius:22px;padding:22px 24px;margin:-8px 0 36px;box-shadow:0 14px 34px rgba(217,154,0,.22)}
+.saude-aviso .aviso-ic{flex:none;width:48px;height:48px;border-radius:15px;background:#d99a00;color:#fff;display:grid;place-items:center}
+.saude-aviso h3{font-size:1.08rem;font-weight:800;letter-spacing:.02em;text-transform:uppercase;margin-bottom:6px}
+.saude-aviso p{font-size:1.06rem;line-height:1.55;font-weight:600}
+.saude-aviso p strong{font-weight:800}
+@media (prefers-color-scheme: dark){
+  .saude-aviso{background:#3d3410;color:#fff3cf;border-color:#ffcf3f;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+  .saude-aviso .aviso-ic{background:#ffcf3f;color:#141036}
+}
+@media(max-width:620px){.saude-aviso{padding:20px;gap:13px}.saude-aviso .aviso-ic{width:42px;height:42px;border-radius:13px}.saude-aviso p{font-size:1rem}}
 .saude-form-card{background:var(--surface);border:1px solid var(--line);border-radius:30px;box-shadow:var(--shadow);padding:32px;margin-top:34px}
 .saude-form-card h3{font-size:clamp(1.45rem,3vw,1.9rem);font-weight:800;margin-bottom:9px}
 .saude-form-card .signup-sub{color:var(--muted);max-width:46rem;margin-bottom:26px}
@@ -1875,6 +1886,14 @@ footer{padding:0 0 56px}
       <h2 id="saude-title">Solzinho, seu <span class="hl">agente de saúde da família</span></h2>
       <p>Consulta marcada, exame para fazer, vacina do filho, remarcação que não pode passar: a CH Digital Saúde <strong>organiza os compromissos de saúde da sua família e lembra você na hora certa</strong> — para ninguém perder data, documento nem retorno.</p>
       <p style="margin-top:16px"><span class="svc-price">CH Digital Saúde família · R$ 19,90/mês</span> <span class="svc-price">Confirmação de consulta para clínica · R$ 99/mês</span></p>
+    </div>
+
+    <div class="saude-aviso" role="note" aria-label="Aviso importante sobre a CH Digital Saúde e o SUS">
+      <span class="aviso-ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 2.6v5.2c0 4.6-3 8.4-7 10.2-4-1.8-7-5.6-7-10.2V5.6z"/><path d="M12 8v5M12 16.5h.01"/></svg></span>
+      <div>
+        <h3>Aviso importante</h3>
+        <p><strong>A CH Digital não é órgão do SUS.</strong> Cartão SUS e consultas pelo SUS são gratuitos. Nosso serviço pago é organização, lembretes e documentos da família. Nunca pedimos senha Gov.br nem prometemos vaga ou consulta garantida.</p>
+      </div>
     </div>
 
     <div class="saude-grid">
